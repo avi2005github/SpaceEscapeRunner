@@ -33,17 +33,17 @@ Ensure you have [Node.js (LTS)](https://nodejs.org/) installed on your machine a
 git clone [https://github.com/YOUR_GITHUB_USERNAME/SpaceEscapeRunner.git](https://github.com/YOUR_GITHUB_USERNAME/SpaceEscapeRunner.git)
 cd SpaceEscapeRunner
 
-**3. Install Core Dependencies**
+**Install Core Dependencies**
 Download the project package builds by running: 
 
 npm install
 
-**4. Boot up the Development Server**
+**Boot up the Development Server**
 Fire up the local Metro Bundler server:
 
 npx expo start
 
-**5. Sync and Play**
+**Sync and Play**
 Ensure your computer and smartphone are logged onto the same Wi-Fi network.
 
 Scan the large terminal QR Code using your phone's native camera app (iOS) or via the Expo Go layout (Android).
